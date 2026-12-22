@@ -1,0 +1,8 @@
+{
+  "name": "scico-animated-studio",
+  "description": "Workflow skill for producing original vertical animated story shorts with Three.js, Remotion, narration, procedural audio, and render QA.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ishu Raj Singh"
+  }
+}
