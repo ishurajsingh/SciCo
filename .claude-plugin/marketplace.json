@@ -1,0 +1,17 @@
+{
+  "name": "scico",
+  "owner": {
+    "name": "Ishu Raj Singh"
+  },
+  "metadata": {
+    "description": "Claude Code plugins and creative workflows from SciCo."
+  },
+  "plugins": [
+    {
+      "name": "scico-animated-studio",
+      "source": "./",
+      "description": "Create original vertical animated story shorts using a Three.js scene inside Remotion, with narration, procedural audio, and render QA.",
+      "version": "1.0.0"
+    }
+  ]
+}
